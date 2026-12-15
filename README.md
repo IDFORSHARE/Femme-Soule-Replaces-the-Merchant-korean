@@ -10,3 +10,12 @@ D드라이브 기준 D:\SteamLibrary\steamapps\common\Slay the Spire 2\mods\Merc
 
 기준 원본 모드는 26.12.15일에 갱신된 0.7.25입니다. 업데이트되며 바뀐 문장은 본 모드가 업데이트 될 동안 번역이 안 된 채 나올 수 있습니다.
 작업은 Claude를 통해 진행되었지만 자막은 모두 공식 한국어판 문장을 그대로 사용했습니다.
+
+
+원본 모드가 그러하듯 이 번역 모드는 비상업적 팬모드입니다.
+팜 술의 아트워크, 애니메이션, 음악, 보이스, 효과음, 대사는 모두 원본인 퓨키 갓디스 슛 트릭과 그 개발진들의 존중받아 마땅한 저작물입니다.
+
+필수 모드
+원본 : 凌珞ing님의 [모드](https://steamcommunity.com/sharedfiles/filedetails/?id=3855087046)
+[RitsuLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3747602295) 
+
